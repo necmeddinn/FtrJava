@@ -1,0 +1,6 @@
+mediapipe==0.10.8
+opencv-python==4.8.1.78
+numpy==1.26.3
+flask==2.3.3
+werkzeug==2.3.7
+flask-cors==4.0.0 
